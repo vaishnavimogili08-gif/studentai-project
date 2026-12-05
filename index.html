@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudentAI | Student Dropout Prediction</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">S</span>
+            <div>
+                <h2>StudentAI</h2>
+                <small>Intelligent Analytics</small>
+            </div>
+        </div>
+
+        <div class="menu-title">MAIN MENU</div>
+
+        <nav>
+
+            <a href="#" class="nav-link active" data-tab="overview">
+                <span>▦</span> Overview
+            </a>
+
+            <a href="#" class="nav-link" data-tab="student">
+                <span>♙</span> Student Details
+            </a>
+
+            <a href="#" class="nav-link" data-tab="prediction">
+                <span>✧</span> AI Prediction
+            </a>
+
+            <a href="#" class="nav-link" data-tab="reports">
+                <span>▤</span> Trends & Reports
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                System Active
+            </div>
+
+            <p>StudentAI Version 2.0</p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- TOP HEADER -->
+
+        <header class="top-header">
+
+            <div>
+                <h1 id="pageTitle">Overview</h1>
+                <p>Student Dropout Prediction and Academic Success System</p>
+            </div>
+
+            <div class="header-right">
+                <span class="admin-badge">ADMIN</span>
+                <div class="profile-icon">SA</div>
+            </div>
+
+        </header>
+
+
+        <!-- ================================= -->
+        <!-- TAB 1: OVERVIEW -->
+        <!-- ================================= -->
+
+        <section id="overview" class="tab-content active">
+
+            <div class="welcome-banner">
+
+                <div>
+                    <span class="welcome-label">WELCOME TO STUDENTAI</span>
+
+                    <h2>Predict Early. Support Better.</h2>
+
+                    <p>
+                        An intelligent early-warning system that helps
+                        institutions identify students who may need
+                        additional academic support.
+                    </p>
+
+                    <button class="primary-btn"
+                        onclick="openTab('student')">
+                        + Enter Student Details
+                    </button>
+
+                </div>
+
+                <div class="banner-icon">✧</div>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+
+            <div class="section-title">
+                <h2>Dataset Overview</h2>
+                <p>Historical statistics from the UCI student dataset.</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">♙</div>
+                    <p>Total Students</p>
+                    <h2>4,424</h2>
+                    <span>Dataset records</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">✓</div>
+                    <p>Graduated</p>
+                    <h2>2,209</h2>
+                    <span>49.93% of dataset</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon red">!</div>
+                    <p>Dropout</p>
+                    <h2>1,421</h2>
+                    <span>32.12% of dataset</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">◷</div>
+                    <p>Enrolled</p>
+                    <h2>794</h2>
+                    <span>17.95% of dataset</span>
+                </div>
+
+            </div>
+
+
+            <!-- CHARTS -->
+
+            <div class="content-grid">
+
+                <div class="panel">
+
+                    <div class="panel-heading">
+                        <h3>Student Outcome Distribution</h3>
+                        <span>Historical Dataset</span>
+                    </div>
+
+                    <div class="distribution-item">
+
+                        <div class="distribution-label">
+                            <span>Graduated</span>
+                            <strong>49.93%</strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-fill graduate-fill"
+                                style="width:49.93%">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="distribution-item">
+
+                        <div class="distribution-label">
+                            <span>Dropout</span>
+                            <strong>32.12%</strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-fill dropout-fill"
+                                style="width:32.12%">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="distribution-item">
+
+                        <div class="distribution-label">
+                            <span>Enrolled</span>
+                            <strong>17.95%</strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-fill enrolled-fill"
+                                style="width:17.95%">
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="panel">
+
+                    <div class="panel-heading">
+                        <h3>Project Workflow</h3>
+                    </div>
+
+                    <div class="workflow">
+
+                        <div class="workflow-item">
+                            <span>01</span>
+                            <div>
+                                <strong>Student Data</strong>
+                                <p>Enter academic details</p>
+                            </div>
+                        </div>
+
+                        <div class="workflow-item">
+                            <span>02</span>
+                            <div>
+                                <strong>Data Processing</strong>
+                                <p>Process 16 input features</p>
+                            </div>
+                        </div>
+
+                        <div class="workflow-item">
+                            <span>03</span>
+                            <div>
+                                <strong>Random Forest</strong>
+                                <p>Analyze student information</p>
+                            </div>
+                        </div>
+
+                        <div class="workflow-item">
+                            <span>04</span>
+                            <div>
+                                <strong>Prediction</strong>
+                                <p>Generate predicted outcome</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="panel technology-panel">
+
+                <h3>Technologies Used</h3>
+
+                <div class="technology-list">
+                    <span>Python</span>
+                    <span>Machine Learning</span>
+                    <span>Random Forest</span>
+                    <span>FastAPI</span>
+                    <span>Node.js</span>
+                    <span>Express.js</span>
+                    <span>MySQL</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================================= -->
+        <!-- TAB 2: STUDENT DETAILS -->
+        <!-- ================================= -->
+
+        <section id="student" class="tab-content">
+
+            <div class="section-title">
+                <h2>Student Information</h2>
+
+                <p>
+                    Enter the student's academic and enrollment details
+                    to generate an AI-based prediction.
+                </p>
+            </div>
+
+
+            <form id="predictionForm">
+
+                <div class="form-panel">
+
+                    <h3>Academic and Enrollment Details</h3>
+
+                    <p class="form-description">
+                        All 16 features are required by the prediction model.
+                        Enter values using the dataset's coding scheme.
+                    </p>
+
+                    <div class="form-grid">
+
+
+                        <div class="form-group">
+                            <label>Age at Enrollment</label>
+                            <input type="number"
+                                name="age_at_enrollment"
+                                min="1" required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Course Code</label>
+                            <input type="number"
+                                name="course"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Application Mode</label>
+                            <input type="number"
+                                name="application_mode"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Previous Qualification</label>
+                            <input type="number"
+                                name="previous_qualification"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Previous Qualification Grade</label>
+                            <input type="number"
+                                step="any"
+                                name="previous_qualification_grade"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Admission Grade</label>
+                            <input type="number"
+                                step="any"
+                                name="admission_grade"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Tuition Fees Up To Date</label>
+                            <select name="tuition_fees_up_to_date" required>
+                                <option value="">Select</option>
+                                <option value="1">Yes (1)</option>
+                                <option value="0">No (0)</option>
+                            </select>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Scholarship Holder</label>
+                            <select name="scholarship_holder" required>
+                                <option value="">Select</option>
+                                <option value="1">Yes (1)</option>
+                                <option value="0">No (0)</option>
+                            </select>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Daytime / Evening Attendance</label>
+                            <input type="number"
+                                name="daytime_evening_attendance"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Educational Special Needs</label>
+                            <select name="educational_special_needs" required>
+                                <option value="">Select</option>
+                                <option value="1">Yes (1)</option>
+                                <option value="0">No (0)</option>
+                            </select>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Combined Credited & Evaluation Units</label>
+                            <input type="number"
+                                step="any"
+                                name="combined_credited_evaluation_units"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>1st Semester Approved Units</label>
+                            <input type="number"
+                                step="any"
+                                name="curricular_units_1st_sem_approved"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>2nd Semester Approved Units</label>
+                            <input type="number"
+                                step="any"
+                                name="curricular_units_2nd_sem_approved"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>Units Without Evaluations</label>
+                            <input type="number"
+                                step="any"
+                                name="curricular_units_without_evaluations_combined"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>1st Semester Performance Index</label>
+                            <input type="number"
+                                step="any"
+                                name="academic_performance_index_1st_semester"
+                                required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label>2nd Semester Performance Index</label>
+                            <input type="number"
+                                step="any"
+                                name="academic_performance_index_2nd_semester"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-actions">
+
+                        <button type="reset" class="secondary-btn">
+                            Reset Form
+                        </button>
+
+                        <button type="submit" id="predictBtn"
+                            class="primary-btn">
+                            Predict Student Outcome →
+                        </button>
+
+                    </div>
+
+                    <p id="statusMessage" class="status-message"></p>
+
+                </div>
+
+            </form>
+
+        </section>
+
+
+
+        <!-- ================================= -->
+        <!-- TAB 3: AI PREDICTION -->
+        <!-- ================================= -->
+
+        <section id="prediction" class="tab-content">
+
+            <div class="section-title">
+                <h2>AI Prediction Results</h2>
+
+                <p>
+                    View the latest student outcome generated
+                    by the Random Forest model.
+                </p>
+            </div>
+
+
+            <div class="prediction-result-panel">
+
+                <div id="noResult">
+
+                    <div class="empty-icon">✧</div>
+
+                    <h3>No Prediction Available</h3>
+
+                    <p>
+                        Enter student details and generate a prediction
+                        to view the result here.
+                    </p>
+
+                    <button class="primary-btn"
+                        onclick="openTab('student')">
+                        Enter Student Details
+                    </button>
+
+                </div>
+
+
+                <div id="resultContent" hidden>
+
+                    <div class="result-top">
+
+                        <div>
+                            <span class="result-label">
+                                PREDICTED STUDENT OUTCOME
+                            </span>
+
+                            <h2 id="predictionResult">-</h2>
+
+                        </div>
+
+                        <div class="result-icon">✧</div>
+
+                    </div>
+
+
+                    <div class="result-grid">
+
+                        <div class="result-box">
+                            <span>Prediction Model</span>
+                            <h3 id="modelResult">Random Forest</h3>
+                        </div>
+
+                        <div class="result-box">
+                            <span>Number of Features</span>
+                            <h3 id="featureResult">16</h3>
+                        </div>
+
+                        <div class="result-box">
+                            <span>Database Status</span>
+                            <h3 id="databaseResult">-</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="probability-section">
+
+                        <h3>Class Probabilities</h3>
+
+                        <div id="probabilityBars">
+                            <p>
+                                Class probabilities are not provided
+                                by the current prediction API.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="recommendation">
+
+                        <h3>Suggested Institutional Support</h3>
+
+                        <p id="recommendationText"></p>
+
+                    </div>
+
+                    <button class="primary-btn"
+                        onclick="openTab('student')">
+                        New Prediction
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================================= -->
+        <!-- TAB 4: TRENDS & REPORTS -->
+        <!-- ================================= -->
+
+        <section id="reports" class="tab-content">
+
+            <div class="section-title">
+
+                <h2>Trends & Reports</h2>
+
+                <p>
+                    Review predictions generated during this browser session.
+                </p>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">▤</div>
+                    <p>Total Predictions</p>
+                    <h2 id="totalPredictions">0</h2>
+                    <span>Current browser session</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon red">!</div>
+                    <p>Dropout Predictions</p>
+                    <h2 id="dropoutPredictions">0</h2>
+                    <span>Requires institutional review</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">✓</div>
+                    <p>Graduate Predictions</p>
+                    <h2 id="graduatePredictions">0</h2>
+                    <span>Predicted graduate outcome</span>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h3>Prediction History</h3>
+                        <span>Recently generated predictions</span>
+                    </div>
+
+                    <button class="secondary-btn"
+                        onclick="downloadReport()">
+                        Download CSV
+                    </button>
+
+                </div>
+
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Sl. No.</th>
+                                <th>Prediction</th>
+                                <th>Model</th>
+                                <th>Date</th>
+                                <th>Database</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="historyTable">
+
+                            <tr>
+                                <td colspan="5">
+                                    No predictions generated yet.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <h3>Student Support Prioritization</h3>
+
+                <p class="support-text">
+                    Students predicted as Dropout can be flagged for
+                    further review by authorized institutional staff.
+                    Predictions should support human assessment, not
+                    replace it.
+                </p>
+
+                <div class="priority-note">
+                    <strong>Important:</strong>
+                    A model prediction is an early-warning indicator,
+                    not a confirmed student outcome.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            StudentAI | Intelligent Student Dropout Prediction System
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
