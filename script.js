@@ -3,7 +3,7 @@
 // =====================================
 
 // Express.js URL
-const API_URL = "http://localhost:3102/api";
+const API_URL = "https://YOUR-NEW-BACKEND-URL.onrender.com";
 
 
 // =====================================
